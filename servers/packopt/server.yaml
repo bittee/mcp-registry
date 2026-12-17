@@ -1,0 +1,19 @@
+name: packopt
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: cost-management
+  tags:
+    - logistics
+    - shipping
+    - 3d-bin-packing
+    - compliance
+    - remote
+about:
+  title: PackOpt
+  description: Pure-Rust 3D bin-packing, cartonization, US/EU carrier DIM-weight optimization, palletizing, Zebra ZPL pack slips, and EU PPWR Article 24 empty-space compliance auditing over unauthenticated Streamable HTTP.
+  icon: https://packopt.xyz/favicon-192x192.png
+remote:
+  transport_type: streamable-http
+  url: https://packopt.xyz/mcp
